@@ -1,0 +1,10 @@
+body{margin:0;background:#f4f9fb;color:#0c2d48;font-family:system-ui,sans-serif;line-height:1.5}
+.shell{max-width:1160px;margin:0 auto;padding:24px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;background:#fff;border:2px solid #0c2d48;border-top:5px solid #0369a1;padding:18px 22px}
+.tags{display:flex;gap:8px;margin-bottom:8px}.tg{font-family:monospace;font-size:11px;font-weight:700;padding:3px 9px;border:1.5px solid #0c2d48}
+.tg.acc{background:#e0f2fe;color:#0369a1;border-color:#0369a1}h1{margin:0 0 6px;font-size:38px}.sub{margin:0;max-width:590px;opacity:.8}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(145px,1fr));gap:10px}.k{border:1.5px solid #0c2d48;padding:10px 12px;background:#f4f9fb}
+.k span{display:block;font-size:10px;text-transform:uppercase;opacity:.7;font-family:monospace}.k strong{display:block;font-family:monospace;font-size:15px;margin-top:4px;color:#0369a1}
+.ctrl{margin-top:16px;display:flex;gap:10px}.btn{font-family:monospace;font-size:12.5px;font-weight:700;padding:9px 14px;border:2px solid #0c2d48;background:#fff;cursor:pointer}
+.btn.active{background:#0369a1;color:#fff;border-color:#0369a1}.card{margin-top:16px;background:#fff;border:2px solid #0c2d48;padding:18px 20px}
+.out{display:flex;flex-direction:column;gap:9px}.row{display:flex;justify-content:space-between;padding:11px 14px;border:1.5px solid #cbd5e1;border-left:5px solid #0369a1;background:#f4f9fb;font-weight:600}
